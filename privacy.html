@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — HIPMedia</title>
+  <style>
+    :root { --bg:#080f20; --panel:#112039; --cyan:#00e5e7; --text:#f3f8ff; --muted:#9fb0c9; --line:#293d5a; }
+    * { box-sizing: border-box; }
+    body { margin:0; font: 15px/1.65 system-ui,-apple-system,'Segoe UI',sans-serif; background:var(--bg); color:var(--text); }
+    .wrap { max-width: 780px; margin: 48px auto; padding: 0 20px; }
+    .card { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:28px; }
+    h1 { margin:0 0 6px; font-size:26px; }
+    h2 { margin:22px 0 8px; font-size:17px; color:var(--cyan); }
+    p, li { color:#dbe7f8; }
+    .muted { color:var(--muted); font-size:14px; }
+    a { color:var(--cyan); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <h1>Privacy Policy for HIPMedia</h1>
+      <p class="muted">Effective date: December 7, 2026 &middot; Operator: Huy In Progress (<a href="mailto:it.dogiahuy@gmail.com">it.dogiahuy@gmail.com</a>)</p>
+
+      <h2>1. Overview</h2>
+      <p>HIPMedia is a private local content-management application built to help the channel owner prepare and publish educational language-learning videos to YouTube. This policy explains what data the application accesses via Google OAuth and YouTube Data API v3.</p>
+
+      <h2>2. Google User Data Accessed</h2>
+      <p>When explicitly authorized by the user through Google OAuth 2.0, HIPMedia requests access only to the following YouTube scopes:</p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/youtube</code> — to verify the connected channel identity (channel ID, title, handle), upload finished videos, and attach custom thumbnails.</li>
+        <li><code>https://www.googleapis.com/auth/youtube.force-ssl</code> — to post pinned educational summary comments on videos uploaded by the channel owner.</li>
+      </ul>
+
+      <h2>3. How Data Is Used &amp; Stored</h2>
+      <ul>
+        <li><strong>Local-only storage:</strong> OAuth credentials and refresh tokens are stored locally on the operator's own machine inside HIPMedia's local configuration directory and are never transmitted to any third-party server.</li>
+        <li><strong>No sale or sharing:</strong> HIPMedia does not sell, rent, or transfer Google user data to third parties, advertisers, or data brokers, and does not use Google API data to train external generalized AI/ML models.</li>
+        <li><strong>Limited Use compliance:</strong> HIPMedia's use and transfer to any other app of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+      </ul>
+
+      <h2>4. Revoking Access &amp; Deleting Data</h2>
+      <p>You can revoke HIPMedia's access at any time from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account Permissions</a> page. Deleting the local token file removes all saved authorization credentials from the machine immediately.</p>
+
+      <h2>5. Contact</h2>
+      <p>If you have questions about this Privacy Policy, contact <a href="mailto:it.dogiahuy@gmail.com">it.dogiahuy@gmail.com</a>. <a href="./index.html">&larr; Back to HIPMedia Home</a></p>
+    </section>
+  </main>
+</body>
+</html>
